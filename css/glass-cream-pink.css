@@ -1,0 +1,166 @@
+
+/* =========================================================
+   GLASS CREAM PINK — Elegant wedding theme
+   Added as an override so existing PHP/JS functionality stays intact.
+   ========================================================= */
+:root {
+  --cream: #fbf6f0;
+  --cream-deep: #f2e7df;
+  --rose: #d99aaa;
+  --rose-deep: #b96f83;
+  --ink: #59464b;
+  --muted: #8b7478;
+  --glass: rgba(255,255,255,.62);
+  --glass-border: rgba(255,255,255,.82);
+  --shadow: 0 18px 55px rgba(113,76,86,.13);
+}
+html { scroll-behavior: smooth; }
+body, .wrapper { background: radial-gradient(circle at 15% 10%, #fff 0, var(--cream) 45%, #f5e8e7 100%) !important; }
+body { color: var(--ink); }
+.card {
+  background: linear-gradient(160deg, #fffaf6 0%, #f8eeea 48%, #f4e5e7 100%) !important;
+  box-shadow: 0 0 70px rgba(111,75,83,.12) !important;
+}
+.overlay {
+  background-image: linear-gradient(145deg, rgba(255,250,246,.28), rgba(223,174,185,.30)), url('../images/intro-bg.png') !important;
+  background-blend-mode: soft-light, normal;
+  background-position: center !important;
+}
+.overlay::before {
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(207,151,166,.18));
+  backdrop-filter: blur(2px);
+}
+.overlay .overlay-content { position:relative; z-index:1; }
+.overlay .overlay-content .toggle-button {
+  background:rgba(255,250,247,.76) !important;
+  border:1px solid rgba(255,255,255,.9) !important;
+  border-radius:28px !important;
+  box-shadow:0 22px 65px rgba(93,61,70,.2), inset 0 1px 0 #fff !important;
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  padding:28px 34px !important;
+  transition:transform .35s ease, box-shadow .35s ease;
+}
+.overlay .overlay-content .toggle-button:hover { transform:translateY(-5px); box-shadow:0 28px 70px rgba(93,61,70,.25) !important; }
+.overlay .overlay-content .toggle-button p { color:var(--ink) !important; }
+.overlay .overlay-content .toggle-button .buka {
+  display:inline-block; margin-top:16px; padding:10px 28px;
+  border-radius:30px; background:linear-gradient(135deg,#dca5b2,#bd788b);
+  color:#fff !important; letter-spacing:2px; box-shadow:0 8px 22px rgba(185,111,131,.25);
+}
+.card section.intro {
+  position:relative;
+  background:linear-gradient(180deg,rgba(255,250,247,.38),rgba(250,239,235,.7)), url('../images/intro2-bg.png') !important;
+  background-size:cover !important; background-position:center !important;
+}
+.card section.intro::after {
+  content:""; position:absolute; inset:18px; border:1px solid rgba(185,111,131,.25);
+  border-radius:24px; pointer-events:none;
+}
+.card section.intro .content { position:relative; z-index:1; }
+.card section.intro .content p.title {
+  color:var(--rose-deep) !important; letter-spacing:4px; text-transform:uppercase;
+}
+.card section.intro .content h2 {
+  color:#76545e !important; text-shadow:0 5px 18px rgba(255,255,255,.8);
+}
+.card section.intro .content .date {
+  color:#775f64 !important; background:rgba(255,255,255,.45);
+  border:1px solid rgba(255,255,255,.65); border-radius:40px;
+  padding:10px 18px; backdrop-filter:blur(12px);
+}
+.card section.info {
+  background:linear-gradient(180deg,#fbf6f0 0%,#f7ece9 55%,#f8f0ec 100%) !important;
+}
+.card section.info .event-info,
+.card section.info .countdown .counter,
+.card section.info .aturcara,
+.card section.info .ucapan .container,
+.card section.info .rsvp .container-message .content,
+.card section.info .rsvp .container-message .content-empty {
+  background:var(--glass) !important;
+  border:1px solid var(--glass-border) !important;
+  border-radius:24px !important;
+  box-shadow:var(--shadow) !important;
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+.card section.info .event-info { padding:30px 24px !important; }
+.card section.info .event-info p { color:var(--ink) !important; }
+.card section.info .event-info .two p { color:var(--rose-deep) !important; }
+.card section.info .event-info .three .title,
+.card section.info .event-info .four .title,
+.card section.info .event-info .five .title,
+.card section.info .aturcara .title,
+.card section.info .countdown .counter .title {
+  color:var(--rose-deep) !important; letter-spacing:2px;
+}
+.card section.info .countdown .counter { padding:24px 14px !important; }
+.card section.info .countdown .counter .count-box {
+  background:rgba(255,255,255,.72) !important; border:1px solid #fff;
+  border-radius:16px !important; box-shadow:0 8px 24px rgba(113,76,86,.08);
+}
+.card section.info .countdown .counter .count-box .value { color:var(--rose-deep) !important; }
+.card section.info .aturcara { padding:26px 22px !important; }
+.card section.info .aturcara > div {
+  background:rgba(255,255,255,.48); border:1px solid rgba(255,255,255,.7);
+  border-radius:15px; padding:13px 16px; margin:9px 0;
+}
+.card section.info .aturcara p { color:var(--ink) !important; }
+.card section.info .ucapan .container { overflow:hidden; }
+.card section.info .ucapan .container img { opacity:.16; }
+.card section.info .ucapan .container .content p { color:var(--ink) !important; }
+.card section.info .rsvp h2 { color:var(--rose-deep) !important; }
+.card section.info .rsvp .container-message .content { margin:10px 0; padding:18px !important; }
+.card section.info .rsvp .container-message .content .name { color:var(--rose-deep) !important; }
+.card section.info .beri-ucapan-button button,
+.toggle-menu button {
+  border:1px solid rgba(255,255,255,.85) !important;
+  border-radius:30px !important;
+  background:linear-gradient(135deg,#dba6b3,#bd7b8d) !important;
+  color:#fff !important; box-shadow:0 9px 24px rgba(185,111,131,.2);
+  transition:transform .25s ease, filter .25s ease;
+}
+.card section.info .beri-ucapan-button button:hover,
+.toggle-menu button:hover { transform:translateY(-2px); filter:brightness(1.04); }
+.card section.footer {
+  background:rgba(255,250,247,.82) !important;
+  border-top:1px solid rgba(185,111,131,.16);
+  backdrop-filter:blur(16px);
+}
+.card section.footer .menu li {
+  background:rgba(255,255,255,.82) !important; color:var(--rose-deep) !important;
+  border:1px solid rgba(255,255,255,.9); box-shadow:0 7px 22px rgba(113,76,86,.12);
+  transition:transform .25s ease, background .25s ease;
+}
+.card section.footer .menu li:hover { transform:translateY(-4px); background:#f5dfe4 !important; }
+.toggle-menu {
+  background:rgba(67,47,53,.38) !important;
+  backdrop-filter:blur(9px); -webkit-backdrop-filter:blur(9px);
+}
+.toggle-menu > div {
+  background:rgba(255,250,247,.92) !important; color:var(--ink) !important;
+  border:1px solid rgba(255,255,255,.95) !important; border-radius:26px !important;
+  box-shadow:0 25px 80px rgba(70,45,53,.24) !important;
+  backdrop-filter:blur(22px); -webkit-backdrop-filter:blur(22px);
+}
+.toggle-menu h1 { color:var(--rose-deep) !important; }
+.toggle-menu p, .toggle-menu label { color:var(--ink) !important; }
+.toggle-menu input, .toggle-menu textarea {
+  background:rgba(255,255,255,.82) !important; color:var(--ink) !important;
+  border:1px solid #ead5d9 !important; border-radius:13px !important;
+}
+.toggle-menu .ucapan-tetamu .button button.tutup { background:#a88f94 !important; }
+@media (max-width:600px) {
+  .card { width:100% !important; }
+  .card section.intro::after { inset:10px; border-radius:18px; }
+  .card section.info .event-info { padding:24px 16px !important; }
+  .card section.info .countdown .counter { padding:18px 8px !important; }
+  .card section.info .aturcara { padding:20px 14px !important; }
+  .card section.footer .menu { gap:10px; }
+  .card section.footer .menu li { box-shadow:0 5px 16px rgba(113,76,86,.1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; animation:none !important; }
+}
